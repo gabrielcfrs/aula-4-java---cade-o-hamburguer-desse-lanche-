@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>hamburgueria</title>
+</head>
+
+<body>
+    <h2>Hamburgueria Chapa Quente <i class='fas fa-hamburger' style='font-size:36px'></i></h1>
+        <button onclick="adicionaritem('X-Burguer',22 )"> X-Burguer R$22 </button><br><br>
+        <button onclick="adicionaritem('X-Salada',18 )"> X-Salada R$18 </button><br><br>
+        <button onclick="adicionaritem('X-Tudo',30 )"> X-Tudão R$30 </button><br><br>
+        <button onclick="adicionaritem('Batata pequena',15 )"> Batata pequena R$15 </button><br><br>
+        <button onclick="adicionaritem('Batata Média',20 )"> Batata Média R$20 </button><br><br>
+        <button onclick="adicionaritem('Batata Grande',25 )"> Batata Grande R$25 </button><br><br>
+
+        <pre id="lista-carrinho"></pre>
+        <b id="total">Total: R$ 0,00</b>
+        <div id="resultado" class="resultado"></div>
+
+        <script>
+
+            var carrinho = [];
+            function adicionaritem(nome, preco) {
+
+                carrinho.push({ nome, preco: preco });
+                atualizarCarrinho();
+            }
+            function atualizarCarrinho() {
+                var total = 0;
+                var lista = "";
+                for (var i = 0; i < carrinho.length; i++){
+                    total += carrinho[i].preco;
+                    lista += carrinho[i].nome + "-R$" +
+                        carrinho[i].preco.toFixed(2) + "\n";
+                }
+
+                document.getElementById("lista-carrinho").innerText = lista;
+                document.getElementById("total").innerText = "Total: R$" + total.toFixed(2);
+            }
+
+
+        </script>
+</body>
+
+</html>

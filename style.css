@@ -1,0 +1,86 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8e1;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TÍTULO */
+h2 {
+    background: linear-gradient(90deg, #ffcc00, #ff3b3b);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 26px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* BOTÕES */
+button {
+    background: #ff3b3b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* HOVER BOTÃO */
+button:hover {
+    background: #ffcc00;
+    color: #000;
+    transform: scale(1.05);
+}
+
+/* LISTA DO CARRINHO */
+#lista-carrinho {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 300px;
+    text-align: left;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    white-space: pre-line;
+}
+
+/* TOTAL */
+#total {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ff3b3b;
+    margin-top: 10px;
+}
+
+/* RESULTADO */
+.resultado {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+    button {
+        width: 90%;
+    }
+
+    #lista-carrinho {
+        width: 90%;
+    }
+}
